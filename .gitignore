@@ -1,0 +1,11 @@
+# Python
+**/__pycache__/
+*.pyc
+.venv/
+
+# Entornos (Credenciales)
+Backend/.env
+
+# Node / Frontend
+Frontend/node_modules/
+Frontend/dist/
